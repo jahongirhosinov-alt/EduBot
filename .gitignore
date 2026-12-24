@@ -1,0 +1,15 @@
+# Maxfiy sozlamalar
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Ma'lumotlar bazasi va loglar
+*.db
+*.db-shm
+*.db-wal
+*.log
